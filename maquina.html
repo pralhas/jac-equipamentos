@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,400..900;1,62..125,700..900&family=Inter:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="css/style.css?v=2">
+<link rel="stylesheet" href="css/style.css?v=3">
 </head>
 <body>
 <!-- Logo JAC (igual ao site de transportes) -->
@@ -20,7 +20,7 @@
 
 <header class="nav" id="nav">
   <a class="nav-logo" href="index.html" aria-label="JAC Equipamentos – início"><svg><use href="#jac-logo"/></svg><span>Equipamentos</span></a>
-  <nav class="nav-links" aria-label="Principal">
+  <nav class="nav-links" id="nav-links" aria-label="Principal">
     <a href="index.html#catalogo">Máquinas</a>
     <a href="index.html?modo=venda#catalogo">Venda</a>
     <a href="index.html?modo=aluguer#catalogo">Aluguer</a>
@@ -28,6 +28,7 @@
     <a href="https://pralhas.github.io/jac-transportes/">Transportes ↗</a>
   </nav>
   <a class="btn btn-red nav-cta" href="#pedido">Pedir proposta</a>
+  <button class="nav-burger" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
 </header>
 
 <main>
@@ -175,7 +176,7 @@
 </footer>
 
 <script src="js/maquinas.js?v=1"></script>
-<script src="js/app.js?v=1"></script>
+<script src="js/app.js?v=2"></script>
 <script src="js/maquina.js?v=1"></script>
 </body>
 </html>
